@@ -1,0 +1,101 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #4324cf;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav a {
+  color: rgb(72, 58, 180);
+  background-color: #252525;
+  padding: 0.5rem 1rem;
+  margin: 0 5px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+nav a:hover {
+  background-color: #8348d0;
+}
+
+.home {
+  text-align: center;
+  padding: 3rem;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.cat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(21, 16, 16, 0.1);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+.cat-card:hover {
+  transform: scale(1.05);
+}
+
+.cat-img {
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(226, 180, 180, 0.6);
+}
+
+.modal-content {
+  background: rgb(84, 59, 209);
+  border-radius: 12px;
+  width: 300px;
+  margin: 10% auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+button {
+  background: #c6b6be;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background: #dcd7da;
+}
+
+footer {
+  text-align: center;
+  background: #cec9e3;
+  padding: 1rem;
+  margin-top: auto;
+}
